@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p24773-e1522172.adobeaemcloud.com/bin/franklin.delivery/praharid/laughing-forms/main"
+    type: "markup"
+    suffix: ".html"
